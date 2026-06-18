@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Wolf Coin — experimental Solana Devnet community token">
+  <title>Wolf Coin | Solana Devnet</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #070b10;
+      --panel: #101821;
+      --gold: #f6b73c;
+      --cyan: #23e5df;
+      --text: #f7f9fb;
+      --muted: #aab5c2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 50% 20%, #12313a 0%, transparent 36%),
+        linear-gradient(145deg, #070b10, #0c1119);
+    }
+
+    main {
+      width: min(960px, calc(100% - 32px));
+      margin: auto;
+      padding: 64px 0;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 48px 24px;
+      border: 1px solid rgba(35, 229, 223, .25);
+      border-radius: 24px;
+      background: rgba(16, 24, 33, .88);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, .45);
+    }
+
+    .logo {
+      width: 190px;
+      max-width: 55vw;
+      border-radius: 24px;
+      box-shadow: 0 0 45px rgba(35, 229, 223, .28);
+    }
+
+    h1 {
+      margin: 24px 0 6px;
+      font-size: clamp(2.6rem, 8vw, 5rem);
+      letter-spacing: -.05em;
+    }
+
+    .symbol {
+      color: var(--cyan);
+      font-size: 1.25rem;
+      letter-spacing: .35em;
+      font-weight: 800;
+    }
+
+    .tagline {
+      max-width: 650px;
+      margin: 24px auto;
+      color: var(--muted);
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .status {
+      display: inline-block;
+      padding: 9px 14px;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      color: var(--gold);
+      font-weight: 750;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .card {
+      padding: 22px;
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 18px;
+      background: rgba(16, 24, 33, .82);
+    }
+
+    .card span {
+      color: var(--muted);
+    }
+
+    .card strong {
+      display: block;
+      margin-top: 8px;
+      font-size: 1.15rem;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--cyan);
+    }
+
+    .warning {
+      margin-top: 24px;
+      padding: 18px;
+      border-left: 4px solid var(--gold);
+      background: rgba(246, 183, 60, .08);
+      line-height: 1.6;
+    }
+
+    footer {
+      margin-top: 36px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <section class="hero">
+      <img class="logo" src="assets/wolf-logo.png" alt="Wolf Coin logo">
+
+      <h1>Wolf Coin</h1>
+      <div class="symbol">WOLF</div>
+
+      <p class="tagline">
+        An experimental community token created on Solana Devnet.
+        Built, minted, branded, and tested by Scott Pollock.
+      </p>
+
+      <div class="status">LIVE ON DEVNET</div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <span>Network</span>
+        <strong>Solana Devnet</strong>
+      </article>
+
+      <article class="card">
+        <span>Supply</span>
+        <strong>1,000,000 WOLF</strong>
+      </article>
+
+      <article class="card">
+        <span>Decimals</span>
+        <strong>9</strong>
+      </article>
+
+      <article class="card">
+        <span>Mint address</span>
+        <strong>HkzA8moxUq72Tdve1EKR9kvwNmedU8astea5KRQBNv46</strong>
+      </article>
+    </section>
+
+    <div class="warning">
+      <strong>Testing notice:</strong>
+      This is a Devnet project. Devnet WOLF has no monetary value and is not
+      being offered as an investment.
+    </div>
+
+    <footer>
+      <a href="https://explorer.solana.com/address/HkzA8moxUq72Tdve1EKR9kvwNmedU8astea5KRQBNv46?cluster=devnet">
+        View Wolf Coin on Solana Explorer
+      </a>
+      <p>Created by Scott Pollock 🐺</p>
+    </footer>
+  </main>
+</body>
+</html>

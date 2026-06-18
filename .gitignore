@@ -1,0 +1,28 @@
+# Wallet keys and secrets
+*.pem
+*.key
+*.seed
+*.gpg
+.env
+.env.*
+deployer.json
+wolf-mint-devnet.json
+id.json
+
+# Validator and build data
+ledger/
+test-ledger/
+node_modules/
+target/
+dist/
+build/
+
+# Backups
+*.tar
+*.tar.gz
+*.zip
+*.sha256
+
+# Operating-system files
+.DS_Store
+Thumbs.db
